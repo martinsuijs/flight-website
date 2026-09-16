@@ -52,43 +52,4 @@
       }
     });
   }
-
-  const agendaItems = document.querySelectorAll(".agenda-item[data-poster]");
-  if (agendaItems.length) {
-    const lightbox = document.createElement("div");
-    lightbox.className = "lightbox";
-    lightbox.hidden = true;
-    lightbox.innerHTML = `
-      <div class="lightbox-backdrop" data-poster-close></div>
-      <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Agenda poster">
-        <button type="button" class="lightbox-close" data-poster-close aria-label="Sluiten">×</button>
-        <img class="lightbox-image" alt="Agenda poster" />
-      </div>
-    `;
-    document.body.appendChild(lightbox);
-
-    const image = lightbox.querySelector(".lightbox-image");
-    const close = () => {
-      lightbox.hidden = true;
-      document.body.classList.remove("lightbox-open");
-      image.removeAttribute("src");
-    };
-
-    agendaItems.forEach((item) => {
-      item.addEventListener("click", () => {
-        image.src = item.dataset.poster;
-        image.alt = item.getAttribute("aria-label") || "Agenda poster";
-        lightbox.hidden = false;
-        document.body.classList.add("lightbox-open");
-      });
-    });
-
-    lightbox.addEventListener("click", (event) => {
-      if (event.target.closest("[data-poster-close]")) close();
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (!lightbox.hidden && event.key === "Escape") close();
-    });
-  }
 })();

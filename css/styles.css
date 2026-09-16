@@ -215,7 +215,7 @@ a {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 0.25rem;
   max-width: 42rem;
 }
 
@@ -223,16 +223,12 @@ a {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.25rem;
+  gap: 0.4rem;
   width: 100%;
-  padding: 1rem 0;
-  border: 0;
+  padding: 1.15rem 0;
   border-bottom: 1px solid #ccc;
-  background: transparent;
   color: inherit;
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
+  text-decoration: none;
   transition: color 0.2s ease;
 }
 
@@ -241,23 +237,62 @@ a {
   color: var(--red);
 }
 
-.agenda-location {
-  font-weight: 700;
-  font-size: 1.15rem;
+.agenda-headline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem 1rem;
 }
 
-.agenda-meta {
-  font-weight: 600;
+.agenda-date {
+  font-weight: 700;
+  font-size: clamp(1.15rem, 2.4vw, 1.35rem);
+  letter-spacing: 0.02em;
+}
+
+.agenda-name {
+  font-weight: 700;
+  font-size: clamp(1.15rem, 2.4vw, 1.35rem);
+  color: var(--red);
+}
+
+.agenda-item:hover .agenda-name,
+.agenda-item:focus-visible .agenda-name {
+  text-decoration: underline;
 }
 
 .agenda-detail {
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.98rem;
+  line-height: 1.45;
 }
 
 .agenda-item:hover .agenda-detail,
 .agenda-item:focus-visible .agenda-detail {
   color: inherit;
+}
+
+.poster-page {
+  max-width: 720px;
+  text-align: center;
+}
+
+.poster-meta {
+  margin: 0 0 0.35rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.poster-detail {
+  margin: 0 0 1.75rem;
+  color: var(--muted);
+}
+
+.agenda-poster {
+  display: block;
+  width: min(100%, 520px);
+  height: auto;
+  margin: 0 auto;
 }
 
 .media-cta {
