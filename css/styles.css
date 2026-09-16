@@ -209,6 +209,57 @@ a {
   min-height: 12rem;
 }
 
+.agenda-list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 42rem;
+}
+
+.agenda-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  width: 100%;
+  padding: 1rem 0;
+  border: 0;
+  border-bottom: 1px solid #ccc;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.agenda-item:hover,
+.agenda-item:focus-visible {
+  color: var(--red);
+}
+
+.agenda-location {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.agenda-meta {
+  font-weight: 600;
+}
+
+.agenda-detail {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.agenda-item:hover .agenda-detail,
+.agenda-item:focus-visible .agenda-detail {
+  color: inherit;
+}
+
 .media-cta {
   margin: 1.5rem 0 0;
 }
