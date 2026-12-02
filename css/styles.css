@@ -232,8 +232,8 @@ a {
   transition: color 0.2s ease;
 }
 
-.agenda-item:hover,
-.agenda-item:focus-visible {
+a.agenda-item:hover,
+a.agenda-item:focus-visible {
   color: var(--red);
 }
 
@@ -256,8 +256,8 @@ a {
   color: var(--red);
 }
 
-.agenda-item:hover .agenda-name,
-.agenda-item:focus-visible .agenda-name {
+a.agenda-item:hover .agenda-name,
+a.agenda-item:focus-visible .agenda-name {
   text-decoration: underline;
 }
 
@@ -267,8 +267,8 @@ a {
   line-height: 1.45;
 }
 
-.agenda-item:hover .agenda-detail,
-.agenda-item:focus-visible .agenda-detail {
+a.agenda-item:hover .agenda-detail,
+a.agenda-item:focus-visible .agenda-detail {
   color: inherit;
 }
 
